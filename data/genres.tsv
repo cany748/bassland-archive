@@ -2,7 +2,7 @@
 > genres
 > node src/genres.js
 
-Dubstep	21874	Trap 5284 (24%), DrumandBass 2031 (9%), Drumstep 1437 (7%), MelodicDubstep 1394 (6%)
+Dubstep	21875	Trap 5284 (24%), DrumandBass 2031 (9%), Drumstep 1437 (7%), MelodicDubstep 1394 (6%)
 Trap	17430	Dubstep 5284 (30%), FutureBass 1972 (11%), DrumandBass 1461 (8%), BassHouse 1447 (8%)
 DrumandBass	9952	Neurofunk 2295 (23%), Dubstep 2031 (20%), Drumstep 1547 (16%), Trap 1461 (15%)
 BassHouse	6486	Trap 1447 (22%), Dubstep 1267 (20%), Breaks 652 (10%), DrumandBass 627 (10%)

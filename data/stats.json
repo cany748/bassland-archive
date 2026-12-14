@@ -41,15 +41,15 @@
   }
  },
  "lite": {
-  "posts": 9563,
-  "with_audio": 8218,
-  "media": 8745,
-  "m_label": 5676,
-  "m_date": 6208,
-  "m_year": 6208,
-  "m_genre": 7616,
-  "m_headline": 6973,
-  "m_any_meta": 7695,
+  "posts": 9564,
+  "with_audio": 8219,
+  "media": 8746,
+  "m_label": 5677,
+  "m_date": 6209,
+  "m_year": 6209,
+  "m_genre": 7617,
+  "m_headline": 6974,
+  "m_any_meta": 7696,
   "with_playlist": 603,
   "multi_genre": 3534,
   "f_self_released": 879,
@@ -62,7 +62,7 @@
   "f_various_labels": 5,
   "repost": 2999,
   "f_limited_release": 1,
-  "audios": 22637,
+  "audios": 22638,
   "playlists": 603,
   "years": {
    "2011": 148,
@@ -80,7 +80,7 @@
    "2023": 827,
    "2024": 727,
    "2025": 1036,
-   "2026": 643
+   "2026": 644
   }
  },
  "native": {
