@@ -2,8 +2,8 @@
 > genres
 > node src/genres.js
 
-Dubstep	21879	Trap 5284 (24%), DrumandBass 2031 (9%), Drumstep 1438 (7%), MelodicDubstep 1394 (6%)
-Trap	17430	Dubstep 5284 (30%), FutureBass 1972 (11%), DrumandBass 1461 (8%), BassHouse 1447 (8%)
+Dubstep	21880	Trap 5285 (24%), DrumandBass 2031 (9%), Drumstep 1438 (7%), MelodicDubstep 1394 (6%)
+Trap	17431	Dubstep 5285 (30%), FutureBass 1972 (11%), DrumandBass 1461 (8%), BassHouse 1447 (8%)
 DrumandBass	9952	Neurofunk 2295 (23%), Dubstep 2031 (20%), Drumstep 1547 (16%), Trap 1461 (15%)
 BassHouse	6488	Trap 1447 (22%), Dubstep 1269 (20%), Breaks 652 (10%), DrumandBass 627 (10%)
 FutureBass	5149	Trap 1972 (38%), Dubstep 776 (15%), Midtempo 492 (10%), BassHouse 348 (7%)
@@ -26,7 +26,7 @@ JumpUp	1111	DrumandBass 1111 (100%), Dubstep 347 (31%), Drumstep 202 (18%), Trap
 ChillTrap	1020	Trap 1013 (99%), FutureBass 212 (21%), other 204 (20%), Dubstep 159 (16%)
 JerseyClub	1009	Trap 689 (68%), Dubstep 259 (26%), FutureBass 199 (20%), BassHouse 137 (14%)
 TechHouse	924	BassHouse 148 (16%), Dubstep 142 (15%), Trap 136 (15%), House 123 (13%)
-FutureBeats	862	Dubstep 318 (37%), Trap 303 (35%), DrumandBass 253 (29%), Drumstep 144 (17%)
+FutureBeats	863	Dubstep 318 (37%), Trap 303 (35%), DrumandBass 253 (29%), Drumstep 144 (17%)
 DeepDubstep	843	Dubstep 837 (99%), Trap 118 (14%), DrumandBass 92 (11%), Garage 85 (10%)
 Hardstyle	758	Trap 378 (50%), Dubstep 213 (28%), BassHouse 94 (12%), Carnival 92 (12%)
 DutchHouse	654	Trap 222 (34%), ElectroHouse 111 (17%), Dubstep 80 (12%), CarnivalBass 54 (8%)
