@@ -1,13 +1,24 @@
 {
  "canon": {
+  "BassHouse": "BassHouse",
+  "Bass House": "BassHouse",
+  "Basshouse": "BassHouse",
   "Dubstep": "Dubstep",
   "dubstep": "Dubstep",
   "DubStep": "Dubstep",
+  "Trap": "Trap",
+  "trap": "Trap",
+  "DrumandBass": "DrumandBass",
+  "DrumAndBass": "DrumandBass",
+  "Drumandbass": "DrumandBass",
+  "Drum and Bass": "DrumandBass",
+  "drumandbass": "DrumandBass",
+  "Drum And Bass": "DrumandBass",
+  "Riddim": "Riddim",
+  "RIddim": "Riddim",
   "MelodicDubstep": "MelodicDubstep",
   "melodicdubstep": "MelodicDubstep",
   "Carnival": "Carnival",
-  "Trap": "Trap",
-  "trap": "Trap",
   "Techno": "Techno",
   "techno": "Techno",
   "Breaks": "Breaks",
@@ -15,17 +26,8 @@
   "ElectroHouse": "ElectroHouse",
   "Electro House": "ElectroHouse",
   "Electrohouse": "ElectroHouse",
-  "BassHouse": "BassHouse",
-  "Bass House": "BassHouse",
-  "Basshouse": "BassHouse",
   "TechHouse": "TechHouse",
   "Tech House": "TechHouse",
-  "DrumandBass": "DrumandBass",
-  "DrumAndBass": "DrumandBass",
-  "Drumandbass": "DrumandBass",
-  "Drum and Bass": "DrumandBass",
-  "drumandbass": "DrumandBass",
-  "Drum And Bass": "DrumandBass",
   "Hardcore": "Hardcore",
   "JungleTerror": "JungleTerror",
   "Jungle Terror": "JungleTerror",
@@ -33,8 +35,6 @@
   "Dutch House": "DutchHouse",
   "FutureBeats": "FutureBeats",
   "Future Beats": "FutureBeats",
-  "Riddim": "Riddim",
-  "RIddim": "Riddim",
   "House": "House",
   "house": "House",
   "Synthwave": "Synthwave",
@@ -387,19 +387,19 @@
  "frequency": [
   [
    "Dubstep",
-   21896
+   21901
   ],
   [
    "Trap",
-   17435
+   17436
   ],
   [
    "DrumandBass",
-   9953
+   9955
   ],
   [
    "BassHouse",
-   6490
+   6491
   ],
   [
    "FutureBass",
@@ -455,7 +455,7 @@
   ],
   [
    "Riddim",
-   1384
+   1385
   ],
   [
    "Carnival",
@@ -1618,7 +1618,7 @@
   [
    "Dubstep",
    "Trap",
-   5289
+   5290
   ],
   [
    "DrumandBass",
@@ -1628,7 +1628,7 @@
   [
    "DrumandBass",
    "Dubstep",
-   2031
+   2032
   ],
   [
    "FutureBass",
@@ -1643,12 +1643,12 @@
   [
    "DrumandBass",
    "Trap",
-   1461
+   1462
   ],
   [
    "BassHouse",
    "Trap",
-   1448
+   1449
   ],
   [
    "Drumstep",
@@ -1663,7 +1663,7 @@
   [
    "Dubstep",
    "Riddim",
-   1384
+   1385
   ],
   [
    "Dubstep",
@@ -1673,7 +1673,7 @@
   [
    "BassHouse",
    "Dubstep",
-   1270
+   1271
   ],
   [
    "DrumandBass",
@@ -1768,7 +1768,7 @@
   [
    "BassHouse",
    "DrumandBass",
-   627
+   628
   ],
   [
    "Breaks",
@@ -20606,46 +20606,214 @@
   ]
  ],
  "companions": {
-  "Dubstep": [
+  "BassHouse": [
    [
     "Trap",
-    5289,
-    0.2415509682133723
+    1449,
+    0.22323216761670003
+   ],
+   [
+    "Dubstep",
+    1271,
+    0.19580958249884456
+   ],
+   [
+    "Breaks",
+    652,
+    0.1004467724541673
    ],
    [
     "DrumandBass",
-    2031,
-    0.09275666788454512
+    628,
+    0.09674934524726544
+   ],
+   [
+    "ElectroHouse",
+    396,
+    0.06100754891388076
+   ],
+   [
+    "House",
+    348,
+    0.05361269450007703
+   ],
+   [
+    "FutureBass",
+    348,
+    0.05361269450007703
+   ],
+   [
+    "Midtempo",
+    297,
+    0.04575566168541057
+   ]
+  ],
+  "DrumandBass": [
+   [
+    "Neurofunk",
+    2295,
+    0.23053741838272224
+   ],
+   [
+    "Dubstep",
+    2032,
+    0.20411853340030137
+   ],
+   [
+    "Drumstep",
+    1547,
+    0.15539929683576093
+   ],
+   [
+    "Trap",
+    1462,
+    0.14686087393269714
+   ],
+   [
+    "Liquid",
+    1162,
+    0.11672526368658966
+   ],
+   [
+    "JumpUp",
+    1111,
+    0.11160220994475138
+   ],
+   [
+    "BassHouse",
+    628,
+    0.06308387744851833
+   ],
+   [
+    "Breaks",
+    590,
+    0.05926670015067805
+   ]
+  ],
+  "Dubstep": [
+   [
+    "Trap",
+    5290,
+    0.24154148212410392
+   ],
+   [
+    "DrumandBass",
+    2032,
+    0.09278115154559152
    ],
    [
     "Drumstep",
     1438,
-    0.06567409572524661
+    0.06565910232409479
    ],
    [
     "MelodicDubstep",
     1395,
-    0.06371026671538181
+    0.06369572165654536
    ],
    [
     "Riddim",
-    1384,
-    0.06320789185239313
+    1385,
+    0.06323912150130132
    ],
    [
     "ElectroHouse",
     1312,
-    0.05991962002192181
+    0.059905940368019724
    ],
    [
     "BassHouse",
-    1270,
-    0.05800146145414688
+    1271,
+    0.058033879731519106
    ],
    [
     "Breaks",
     923,
-    0.042153818048958715
+    0.04214419432902607
+   ]
+  ],
+  "Trap": [
+   [
+    "Dubstep",
+    5290,
+    0.3033952741454462
+   ],
+   [
+    "FutureBass",
+    1972,
+    0.11309933470979583
+   ],
+   [
+    "DrumandBass",
+    1462,
+    0.08384950676760725
+   ],
+   [
+    "BassHouse",
+    1449,
+    0.08310392291810048
+   ],
+   [
+    "ChillTrap",
+    1013,
+    0.05809818765771966
+   ],
+   [
+    "Breaks",
+    967,
+    0.055459967882541865
+   ],
+   [
+    "Drumstep",
+    955,
+    0.054771736636843316
+   ],
+   [
+    "Midtempo",
+    927,
+    0.05316586373021335
+   ]
+  ],
+  "Riddim": [
+   [
+    "Dubstep",
+    1385,
+    1
+   ],
+   [
+    "Trap",
+    193,
+    0.13935018050541517
+   ],
+   [
+    "DrumandBass",
+    107,
+    0.07725631768953069
+   ],
+   [
+    "Drumstep",
+    61,
+    0.04404332129963899
+   ],
+   [
+    "DeepDubstep",
+    60,
+    0.04332129963898917
+   ],
+   [
+    "JumpUp",
+    57,
+    0.04115523465703971
+   ],
+   [
+    "FutureDubstep",
+    52,
+    0.03754512635379061
+   ],
+   [
+    "BassHouse",
+    43,
+    0.03104693140794224
    ]
   ],
   "MelodicDubstep": [
@@ -20732,48 +20900,6 @@
     0.08713692946058091
    ]
   ],
-  "Trap": [
-   [
-    "Dubstep",
-    5289,
-    0.30335531975910524
-   ],
-   [
-    "FutureBass",
-    1972,
-    0.11310582162317179
-   ],
-   [
-    "DrumandBass",
-    1461,
-    0.08379696013765414
-   ],
-   [
-    "BassHouse",
-    1448,
-    0.08305133352451964
-   ],
-   [
-    "ChillTrap",
-    1013,
-    0.05810151993117293
-   ],
-   [
-    "Breaks",
-    967,
-    0.05546314883854316
-   ],
-   [
-    "Drumstep",
-    955,
-    0.0547748781187267
-   ],
-   [
-    "Midtempo",
-    927,
-    0.05316891310582162
-   ]
-  ],
   "Breaks": [
    [
     "Trap",
@@ -20814,48 +20940,6 @@
     "Midtempo",
     239,
     0.08182129407737077
-   ]
-  ],
-  "BassHouse": [
-   [
-    "Trap",
-    1448,
-    0.22311248073959938
-   ],
-   [
-    "Dubstep",
-    1270,
-    0.19568567026194145
-   ],
-   [
-    "Breaks",
-    652,
-    0.10046224961479198
-   ],
-   [
-    "DrumandBass",
-    627,
-    0.09661016949152543
-   ],
-   [
-    "ElectroHouse",
-    396,
-    0.061016949152542375
-   ],
-   [
-    "House",
-    348,
-    0.05362095531587057
-   ],
-   [
-    "FutureBass",
-    348,
-    0.05362095531587057
-   ],
-   [
-    "Midtempo",
-    297,
-    0.04576271186440678
    ]
   ],
   "ElectroHouse": [
@@ -20940,48 +21024,6 @@
     "Garage",
     47,
     0.05070118662351672
-   ]
-  ],
-  "DrumandBass": [
-   [
-    "Neurofunk",
-    2295,
-    0.230583743594896
-   ],
-   [
-    "Dubstep",
-    2031,
-    0.20405907766502562
-   ],
-   [
-    "Drumstep",
-    1547,
-    0.15543052346026323
-   ],
-   [
-    "Trap",
-    1461,
-    0.1467899125891691
-   ],
-   [
-    "Liquid",
-    1162,
-    0.11674871897920225
-   ],
-   [
-    "JumpUp",
-    1111,
-    0.11162463578820456
-   ],
-   [
-    "BassHouse",
-    627,
-    0.06299608158344218
-   ],
-   [
-    "Breaks",
-    590,
-    0.05927860946448307
    ]
   ],
   "Hardcore": [
@@ -21108,48 +21150,6 @@
     "Hardstyle",
     6,
     0.09230769230769231
-   ]
-  ],
-  "Riddim": [
-   [
-    "Dubstep",
-    1384,
-    1
-   ],
-   [
-    "Trap",
-    193,
-    0.13945086705202311
-   ],
-   [
-    "DrumandBass",
-    107,
-    0.0773121387283237
-   ],
-   [
-    "Drumstep",
-    61,
-    0.04407514450867052
-   ],
-   [
-    "DeepDubstep",
-    60,
-    0.04335260115606936
-   ],
-   [
-    "JumpUp",
-    57,
-    0.041184971098265896
-   ],
-   [
-    "FutureDubstep",
-    52,
-    0.03757225433526012
-   ],
-   [
-    "BassHouse",
-    43,
-    0.03106936416184971
    ]
   ],
   "Techno": [
