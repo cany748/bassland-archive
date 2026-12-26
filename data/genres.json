@@ -1,11 +1,11 @@
 {
  "canon": {
-  "BassHouse": "BassHouse",
-  "Bass House": "BassHouse",
-  "Basshouse": "BassHouse",
   "Dubstep": "Dubstep",
   "dubstep": "Dubstep",
   "DubStep": "Dubstep",
+  "BassHouse": "BassHouse",
+  "Bass House": "BassHouse",
+  "Basshouse": "BassHouse",
   "HardDance": "HardDance",
   "Hard Dance": "HardDance",
   "MelodicDubstep": "MelodicDubstep",
@@ -387,7 +387,7 @@
  "frequency": [
   [
    "Dubstep",
-   21921
+   21922
   ],
   [
    "Trap",
@@ -20610,42 +20610,42 @@
    [
     "Trap",
     5293,
-    0.24145796268418412
+    0.24144694827114313
    ],
    [
     "DrumandBass",
     2036,
-    0.09287897449933853
+    0.09287473770641365
    ],
    [
     "Drumstep",
     1442,
-    0.065781670544227
+    0.06577866982939513
    ],
    [
     "MelodicDubstep",
     1397,
-    0.06372884448702158
+    0.06372593741446948
    ],
    [
     "Riddim",
     1385,
-    0.06318142420510013
+    0.06317854210382265
    ],
    [
     "ElectroHouse",
     1316,
-    0.06003375758405182
+    0.060031019067603324
    ],
    [
     "BassHouse",
     1272,
-    0.05802654988367319
+    0.058023902928564915
    ],
    [
     "Breaks",
     924,
-    0.04215136170795128
+    0.04214943891980659
    ]
   ],
   "HardDance": [
